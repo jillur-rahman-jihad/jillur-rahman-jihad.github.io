@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jillur Rahman Jihad</title>
+  <meta name="description" content="Jillur Rahman Jihad, computer science graduate from BRAC University. Software, machine learning and computer vision, including automated measurement of Kirby-Bauer inhibition zones.">
+  <meta property="og:title" content="Jillur Rahman Jihad">
+  <meta property="og:description" content="Software, machine learning and computer vision. IT intern at Ispahani Group, BRAC University CSE graduate.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#E4E9E7">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#research">Skip to content</a>
+
+  <header class="top wrap">
+    <a class="top__home" href="#" aria-label="Back to top">JRJ</a>
+    <nav aria-label="Sections">
+      <a href="#research">Research</a>
+      <a href="#work">Work</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="name">
+      <div class="hero__text">
+        <h1 id="name">Jillur<br>Rahman<br>Jihad</h1>
+        <p class="hero__lede">I build software and train models that measure things. Most recently, the clear rings antibiotics leave on a petri dish.</p>
+        <p class="hero__now">Computer science graduate, BRAC University. Currently an IT intern at Ispahani Group in Dhaka.</p>
+        <p class="hero__links">
+          <a href="mailto:jillur.rahman.jihad@g.bracu.ac.bd">Email me</a>
+          <a href="https://github.com/jillur-rahman-jihad" rel="me">GitHub</a>
+        </p>
+      </div>
+
+      <figure class="plate">
+        <div class="plate__dish" id="plate" role="group" aria-label="Agar plate. Each antibiotic disc links to a project."></div>
+        <figcaption class="plate__caption">
+          <span id="plate-caption" aria-live="polite">Each disc is a project. Pick one to see its zone measured.</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section class="block wrap" id="research" aria-labelledby="research-h">
+      <h2 id="research-h">Research</h2>
+      <div class="block__body">
+        <article class="paper">
+          <p class="paper__status">Under review at <em>PLOS Digital Health</em></p>
+          <h3>Automated inhibition zone instance segmentation and measurement via geometry-guided Mask R-CNN in Kirby-Bauer testing</h3>
+          <div class="paper__text">
+            <p>In a Kirby-Bauer test, paper discs soaked in antibiotics sit on a plate of bacteria. Where a drug works, a clear ring forms, and its diameter decides whether the strain counts as susceptible or resistant. Labs still measure those rings by hand with a ruler or calipers.</p>
+            <p>My thesis replaces the ruler. A Mask R-CNN model segments every zone on the plate as its own instance, a geometry-guided objective keeps each mask close to the round shape real zones have, and the diameters are read off the masks in millimetres.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="block wrap" id="work" aria-labelledby="work-h">
+      <h2 id="work-h">Work</h2>
+      <div class="block__body">
+        <div class="job">
+          <div class="job__head">
+            <h3>IT intern, Ispahani Group</h3>
+            <p class="job__when">November 2026 to now</p>
+          </div>
+          <p>I work in the IT department, building AI systems and internal software with the team. Two pilot projects so far:</p>
+          <ul class="job__list">
+            <li>A workforce optimisation system</li>
+            <li>An HR policy assistant</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <div class="block__body">
+        <p class="block__intro">Course projects from BRAC University, with the code on GitHub.</p>
+        <ul class="projects" id="project-list">
+          <li id="p-unet" data-code="U-Net">
+            <span class="disc" aria-hidden="true">U-Net</span>
+            <div class="projects__main">
+              <h3>Attention U-Net for the BRISC2025 segmentation task</h3>
+              <p>Image Processing</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/CSE428_">Source<span class="vh"> for Attention U-Net</span></a>
+          </li>
+          <li id="p-lstm" data-code="LSTM">
+            <span class="disc" aria-hidden="true">LSTM</span>
+            <div class="projects__main">
+              <h3>LSTM autoencoder for the MAESTRO piano MIDI dataset</h3>
+              <p>Neural Networks</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/musicgen-lstm-ae">Source<span class="vh"> for LSTM autoencoder</span></a>
+          </li>
+          <li id="p-ml" data-code="ML">
+            <span class="disc" aria-hidden="true">ML</span>
+            <div class="projects__main">
+              <h3>Predicting customer purchases with classifiers</h3>
+              <p>Artificial Intelligence. Trained and compared several classifiers on customer buying behaviour.</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/CSE422-Project">Source<span class="vh"> for customer prediction</span></a>
+          </li>
+          <li id="p-asm" data-code="8086">
+            <span class="disc" aria-hidden="true">8086</span>
+            <div class="projects__main">
+              <h3>Password manager in Intel 8086 assembly</h3>
+              <p>Microprocessors</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/CSE341-Project">Source<span class="vh"> for 8086 password manager</span></a>
+          </li>
+          <li id="p-lab" data-code="SAD">
+            <span class="disc" aria-hidden="true">SAD</span>
+            <div class="projects__main">
+              <h3>Lab procurement and vendor management system</h3>
+              <p>Systems Analysis and Design. Purchasing and supplier tracking for university labs.</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/University-Lab-Procurement-Vendor-Management-System">Source<span class="vh"> for procurement system</span></a>
+          </li>
+          <li id="p-thesis" data-code="TS">
+            <span class="disc" aria-hidden="true">TS</span>
+            <div class="projects__main">
+              <h3>ThesisSphere</h3>
+              <p>Software Engineering</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/ThesisSphere">Source<span class="vh"> for ThesisSphere</span></a>
+          </li>
+          <li id="p-jobs" data-code="PHP">
+            <span class="disc" aria-hidden="true">PHP</span>
+            <div class="projects__main">
+              <h3>Job portal</h3>
+              <p>Database Systems. A database-driven job board in PHP and MySQL.</p>
+            </div>
+            <a href="https://github.com/jillur-rahman-jihad/Job-Portal">Source<span class="vh"> for job portal</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block wrap" id="education" aria-labelledby="education-h">
+      <h2 id="education-h">Education</h2>
+      <div class="block__body">
+        <ol class="edu" reversed>
+          <li>
+            <p class="edu__years">2022 to 2026</p>
+            <div>
+              <h3>BSc in Computer Science and Engineering, BRAC University</h3>
+              <p>CGPA 3.92 out of 4.00, graduated with Highest Distinction. Coursework included software engineering, systems analysis and design, and database systems.</p>
+            </div>
+          </li>
+          <li>
+            <p class="edu__years">2019 to 2021</p>
+            <div>
+              <h3>Higher Secondary Certificate, Ispahani Public School and College</h3>
+              <p>GPA 5.00 out of 5.00</p>
+            </div>
+          </li>
+          <li>
+            <p class="edu__years">2015 to 2019</p>
+            <div>
+              <h3>Secondary School Certificate, Comilla Modern High School</h3>
+              <p>GPA 5.00 out of 5.00</p>
+            </div>
+          </li>
+        </ol>
+
+        <div class="honours">
+          <h3>Recognition</h3>
+          <ul>
+            <li>Highest Distinction, BRAC University</li>
+            <li>Vice Chancellor's List and Dean's List, ten times</li>
+            <li>BRAC University merit-based scholarship</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="block wrap" id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Toolkit</h2>
+      <div class="block__body">
+        <dl class="kit">
+          <div><dt>Languages</dt><dd>Python, C, JavaScript, PHP</dd></div>
+          <div><dt>Machine learning</dt><dd>PyTorch, scikit-learn, pandas, Jupyter</dd></div>
+          <div><dt>Web and data</dt><dd>HTML, CSS, React, Node.js, Express, MySQL, MongoDB</dd></div>
+          <div><dt>Everyday tools</dt><dd>Linux, Git and GitHub, VS Code, MS Office</dd></div>
+          <div><dt>Spoken</dt><dd>Bangla (native), English (IELTS 6.5)</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact wrap" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Get in touch</h2>
+      <p>I'm open to internships, graduate roles and research collaborations.</p>
+      <a class="contact__mail" href="mailto:jillur.rahman.jihad@g.bracu.ac.bd">jillur.rahman.jihad@g.bracu.ac.bd</a>
+      <p class="contact__more">Code on <a href="https://github.com/jillur-rahman-jihad" rel="me">GitHub</a>. Based in Dhaka, Bangladesh.</p>
+    </section>
+  </main>
+
+  <footer class="foot wrap">
+    <p>© 2026 Jillur Rahman Jihad</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
